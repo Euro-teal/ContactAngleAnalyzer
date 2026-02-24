@@ -8,7 +8,7 @@
 
 ## ダウンロード
 
-👉 [Releases](../../releases) からzipファイルをダウンロードしてください。  
+👉 [Releases](../../releases) からContactAngleAnalyzer.zipファイルをダウンロードしてください。  
 解凍後、`ContactAngleAnalyzer.exe` をダブルクリックするだけで起動します（インストール不要）。
 
 **動作環境**
@@ -124,4 +124,4 @@ JPG、PNG、BMP、TIF
 
 ---
 
-*Contact Angle Analyzer beta v1.3 — For Research and Educational Use*
+*Contact Angle Analyzer v1.0 — For Research and Educational Use*
